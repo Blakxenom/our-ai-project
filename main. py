@@ -1,2 +1,27 @@
-print("Hello, our AI don start!")
-print("Me and TG dey build am together")
+# Our AI Project - School Assistant Chatbot
+# Created by Blakxenom and TG
+
+def main():
+    print("Hello! I am your School Assistant.")
+    print("You can ask me about Photosynthesis, Nigeria, or Mathematics.")
+    print("Type 'exit' to stop.")
+
+    while True:
+        question = input("\nAsk me a question: ").lower()
+
+        if question == "exit":
+            print("Thank you! Goodbye and keep studying hard.")
+            break
+        elif "hello" in question or "hi" in question:
+            print("Hello! How are you doing today?")
+        elif "photosynthesis" in question:
+            print("Photosynthesis is the process by which plants use sunlight, water, and carbon dioxide to produce food and oxygen.")
+        elif "capital" in question and "nigeria" in question:
+            print("The capital of Nigeria is Abuja.")
+        elif "2 + 2" in question or "2+2" in question:
+            print("2 + 2 is equal to 4.")
+        else:
+            print("I am still learning. I do not know the answer to that question yet.")
+
+if __name__ == "__main__":
+    main()
